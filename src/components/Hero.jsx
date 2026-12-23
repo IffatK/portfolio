@@ -71,16 +71,16 @@ export default function Hero() {
 
     <div className="hero-main">
       <div className="hero-copy">
-        <p className="eyebrow blue-text">Hello, I’m</p>
+        <p className="eyebrow blue-text">Frontend Developer</p>
         <h1 className="hero-title"><span className="hero-title-line">Iffat Khan<span className="hero-name-period">.</span></span></h1>
         <div className="hero-pill"><span>React.js</span><b>·</b><span>JavaScript</span><b>·</b><span>Frontend development</span></div>
-        <p className="hero-role">Frontend Developer <span>·</span> React.js Developer</p>
-        <p className="body-copy">I’m a third-year BTech student with a two-year diploma in Information Technology. I love turning complex ideas into clean, intuitive interfaces and building practical digital experiences.</p>
+        <p className="hero-role">Building thoughtful interfaces. Turning ideas into experiences.</p>
+        <p className="body-copy">I build responsive web applications with React and JavaScript, bringing together clean interfaces, functional engineering and thoughtful problem-solving.</p>
         <div className="hero-actions">
           <a className="button button-dark" href="#work">View my work <ArrowDownRight size={17}/></a>
-          <a className="text-link" href="#about">About me <ArrowUpRight size={15}/></a>
+          <a className="text-link" href="#contact">Let’s connect <ArrowUpRight size={15}/></a>
         </div>
-        <div className="hero-location"><span className="location-dot"/><MapPin size={13}/> Open to frontend opportunities</div>
+        <div className="hero-location"><span className="location-dot"/><MapPin size={13}/> Mumbai, India · Open to internship opportunities</div>
       </div>
 
       <HeroDeveloperVisual/>

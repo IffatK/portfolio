@@ -1,0 +1,8 @@
+.award-groups { display: grid; gap: 22px; }
+.award-groups h4 { color: var(--yellow); text-transform: uppercase; }
+.beyond-copy { color: var(--white); max-width: 650px; line-height: 1.75; }
+.beyond-copy p:first-child { font-size: 20px; font-weight: 600; margin-top: 0; }
+.contact-location { border-bottom: 1px solid rgba(255,255,255,.36); padding: 13px 0 13px 33px; font-size: 14px; font-weight: 600; }
+.contact-location small { display: block; font: 11px var(--mono); opacity: .8; margin-top: 4px; }
+.footer-socials { display: flex; flex-wrap: wrap; gap: 12px; font: 11px var(--mono); }
+.footer-socials a:hover { text-decoration: underline; }

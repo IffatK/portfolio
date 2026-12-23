@@ -6,5 +6,6 @@ import './styles/global.css';
 import './styles/animations.css';
 import './styles/responsive.css';
 import './styles/hero.css';
+import './styles/content.css';
 
 createRoot(document.getElementById('root')).render(<React.StrictMode><App /></React.StrictMode>);

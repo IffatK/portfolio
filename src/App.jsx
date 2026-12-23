@@ -8,7 +8,7 @@ import About from './sections/About.jsx';
 import Skills from './sections/Skills.jsx';
 import Projects from './sections/Projects.jsx';
 import Experience from './sections/Experience.jsx';
-import Achievements from './sections/Achievements.jsx';
+import BeyondCode from './sections/BeyondCode.jsx';
 import Process from './sections/Process.jsx';
 import Contact from './sections/Contact.jsx';
 
@@ -38,7 +38,7 @@ export default function App() {
       <Skills />
       <Projects />
       <Experience />
-      <Achievements />
+      <BeyondCode />
       <Process />
     </main>
     <Contact />
